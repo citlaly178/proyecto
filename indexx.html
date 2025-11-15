@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Alumnos</title>
+  <style>
+    /* Fondo general */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #ffe6f2, #f8c3e0);
+      color: #4a004f;
+      text-align: center;
+    }
+
+    /* Encabezado */
+    header {
+      background-color: #ff66b2;
+      color: white;
+      padding: 40px 20px;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 1px;
+    }
+
+    /* Contenedor principal */
+    main {
+      margin-top: 60px;
+    }
+
+    /* Título secundario */
+    h2 {
+      color: #b30059;
+      margin-bottom: 30px;
+      font-size: 1.5em;
+    }
+
+    /* Contenedor de botones */
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    /* Botones del menú */
+    .menu a {
+      text-decoration: none;
+      background-color: #ff99cc;
+      color: white;
+      font-weight: bold;
+      padding: 15px 30px;
+      border-radius: 15px;
+      font-size: 1.1em;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .menu a:hover {
+      background-color: #ff66b2;
+      transform: scale(1.07);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Pie de página */
+    footer {
+      margin-top: 80px;
+      background-color: #ff66b2;
+      color: white;
+      padding: 15px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      font-size: 0.9em;
+      box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Animación sutil al cargar */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header, .menu a {
+      animation: fadeIn 1s ease-in;
+    }
+  </style
+
+
+>
+</head>
+<body>
+    <header>
+        <h1>Sistema de Alumnos y Calificaciones</h1>
+        <nav>
+            <ul>
+                <li><a href="index.php">Alumnos</a></li>
+                <li><a href="docentes_insertar.php">Docentes</a></li>
+                <li><a href="calificaciones_insertar.php">Calificaciones</a></li>
+                <li><a href="materias_insertar.php">Materias</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>
